@@ -1,0 +1,718 @@
+{
+ "a_intro1": {
+  "who": "ADMIN",
+  "text": "Good morning. Please do not be alarmed by the ceiling. It is only new to you."
+ },
+ "a_intro2": {
+  "who": "ADMIN",
+  "text": "I am the Admin. You are Subject Forty-Seven. This is the Continuum, a place for tests."
+ },
+ "a_intro3": {
+  "who": "ADMIN",
+  "text": "Complete them all, and you may leave. That is a promise, and it has been formatted as one."
+ },
+ "a_welcome1": {
+  "who": "ADMIN",
+  "text": "Welcome to the Welcome Center. You have been welcomed. Please proceed to the right."
+ },
+ "a_welcome2": {
+  "who": "ADMIN",
+  "text": "Everyone proceeds to the right. It is practically tradition."
+ },
+ "a_time1": {
+  "who": "ADMIN",
+  "text": "You may notice that the world only moves when you do. This is not a fault. It is a compliment."
+ },
+ "a_gap": {
+  "who": "ADMIN",
+  "text": "Ahead is a gap. We considered filling it, but then we would not learn anything about you."
+ },
+ "a_door1": {
+  "who": "ADMIN",
+  "text": "That door is not locked. It is simply waiting for later."
+ },
+ "a_door2": {
+  "who": "ADMIN",
+  "text": "Later arrives while you walk right. A wall may stop you. It does not stop you walking."
+ },
+ "a_ferry": {
+  "who": "ADMIN",
+  "text": "The ferry leaves when you do. Do hold the railing. Or lean on it. Leaning is a form of travel."
+ },
+ "a_ferry2": {
+  "who": "ADMIN",
+  "text": "Excellent. Most subjects try to swim. There is no water. That is the sad part."
+ },
+ "n_intern1": {
+  "who": "INTERN",
+  "text": "Oh! Hi! You're the new one! I'm not supposed to say how the last one went."
+ },
+ "n_intern2": {
+  "who": "INTERN",
+  "text": "It went fine! It went fine forty-six times."
+ },
+ "n_intern3": {
+  "who": "INTERN",
+  "text": "Please don't tell the Admin I have a face."
+ },
+ "a_lift1": {
+  "who": "ADMIN",
+  "text": "This is an elevator. It is very punctual, which is why it always leaves before you."
+ },
+ "a_lift2": {
+  "who": "ADMIN",
+  "text": "Gone. If only you had arrived earlier. If only that were a thing a person could do."
+ },
+ "n_jan1": {
+  "who": "JANITOR",
+  "text": "I lean on that wall on my breaks. Funny thing. The break never ends, and the elevator comes back."
+ },
+ "n_jan2": {
+  "who": "JANITOR",
+  "text": "Walk left, and I un-mop the floor. I have mopped this floor negative two times."
+ },
+ "n_jan3": {
+  "who": "JANITOR",
+  "text": "It leaves as you walk to it. So don't start walking from so far away."
+ },
+ "a_fall1": {
+  "who": "ADMIN",
+  "text": "The ceiling here is made of regulation foam. It falls slowly, out of respect."
+ },
+ "a_fall2": {
+  "who": "ADMIN",
+  "text": "You climbed a ceiling. I am writing that down exactly as it happened."
+ },
+ "a_safe1": {
+  "who": "ADMIN",
+  "text": "For this test, please trust the signs. Our signage is accurate to within fifty percent."
+ },
+ "a_safe2": {
+  "who": "ADMIN",
+  "text": "You chose danger. Interesting. The form only had a box for safe."
+ },
+ "n_maint1": {
+  "who": "JANITOR",
+  "text": "They asked me to swap the signs. I said that's dishonest. They said, that's the budget."
+ },
+ "n_maint2": {
+  "who": "JANITOR",
+  "text": "I painted the cracks as neatly as I could. A crack should still look like a crack."
+ },
+ "n_maint3": {
+  "who": "JANITOR",
+  "text": "Never trust a floor that has to tell you about itself."
+ },
+ "a_press0": {
+  "who": "ADMIN",
+  "text": "The exit is directly ahead. There is also a button. You will not need the button."
+ },
+ "a_press1": {
+  "who": "ADMIN",
+  "text": "Nothing happened. You see? Some things do nothing. Please continue as if you had not done that."
+ },
+ "a_press2": {
+  "who": "ADMIN",
+  "text": "Ah. You are downstairs. That is where the exit is. I would have told you, but you seemed busy."
+ },
+ "a_fake1": {
+  "who": "ADMIN",
+  "text": "That is a picture of an exit. A very good one. It leads to the start, like most pictures."
+ },
+ "a_city1": {
+  "who": "ADMIN",
+  "text": "Welcome to the Impossible City. Real people live here. Please do not look for them."
+ },
+ "a_city2": {
+  "who": "ADMIN",
+  "text": "The buildings commute. If your building leaves without you, another will be along shortly, or previously."
+ },
+ "a_city3": {
+  "who": "ADMIN",
+  "text": "Mind the bridge ahead. It is a historic bridge, in the sense that it is over."
+ },
+ "n_com1": {
+  "who": "COMMUTER",
+  "text": "I live on the ninth floor of that one. Mornings, it's the ninth floor of somewhere else."
+ },
+ "n_com2": {
+  "who": "COMMUTER",
+  "text": "The trick is the chimney. Lean on it, and the city hurries up for you."
+ },
+ "n_com3": {
+  "who": "COMMUTER",
+  "text": "My window is painted on. The rent is real, though."
+ },
+ "a_bridge1": {
+  "who": "ADMIN",
+  "text": "The bridge fell seven seconds ago. You have missed it by seven seconds. How careless of you to be here now."
+ },
+ "a_bridge2": {
+  "who": "ADMIN",
+  "text": "You crossed a bridge that does not exist. Accounting will want a word."
+ },
+ "a_bank1": {
+  "who": "ADMIN",
+  "text": "The First Temporal Bank. The vault opens for anyone with a lever and a little foresight."
+ },
+ "a_bank2": {
+  "who": "ADMIN",
+  "text": "Pull the lever, by all means. Then walk back to the vault, and tell me what you notice."
+ },
+ "n_bank1": {
+  "who": "BANKER",
+  "text": "Every step left is a withdrawal. Spend more than you saved, and the past takes your purchases back."
+ },
+ "n_bank2": {
+  "who": "BANKER",
+  "text": "Do use the treadmill. Walk right, go nowhere, become rich."
+ },
+ "n_bank3": {
+  "who": "BANKER",
+  "text": "People say time is money. Nonsense. Money can't open a vault. I should know. I am one."
+ },
+ "n_wait1": {
+  "who": "WAITING MAN",
+  "text": "I have been standing here for four hundred years. The elevator is still broken."
+ },
+ "n_wait2": {
+  "who": "WAITING MAN",
+  "text": "I have watched empires rise from this spot. I have also watched you walk past. Twice."
+ },
+ "n_wait3": {
+  "who": "WAITING MAN",
+  "text": "Do not walk left. You would not like what you learn about me."
+ },
+ "a_clock1": {
+  "who": "ADMIN",
+  "text": "Two clock hands, each with its own opinion. They agree now and then. It is posted."
+ },
+ "a_clock2": {
+  "who": "ADMIN",
+  "text": "You read the sign. I confess we put it up as decoration."
+ },
+ "a_tide1": {
+  "who": "ADMIN",
+  "text": "Today's forecast is water, rising steadily, in the direction of your future."
+ },
+ "a_tide2": {
+  "who": "ADMIN",
+  "text": "The gate is shut. Its lever is downstairs, under the sea. It was a lovely dry basement, earlier."
+ },
+ "n_fish1": {
+  "who": "WAITING MAN",
+  "text": "Been fishing here all day. Caught nothing. Then the tide goes out and un-catches it."
+ },
+ "n_fish2": {
+  "who": "WAITING MAN",
+  "text": "There's a room under this roof. Dry as toast, if you get there before the water thinks of it."
+ },
+ "a_train1": {
+  "who": "ADMIN",
+  "text": "The Express crosses the bay and stops very suddenly. Passengers, historically, do not."
+ },
+ "a_train2": {
+  "who": "ADMIN",
+  "text": "That was not a stop. That was a resignation. Well flown."
+ },
+ "a_train3": {
+  "who": "ADMIN",
+  "text": "The residents thank you for visiting. All of them. Both of them. Please move along."
+ },
+ "a_dept1": {
+  "who": "ADMIN",
+  "text": "This is the Department of Bad Decisions. Every bad decision you make will be handled by a worse one."
+ },
+ "a_dept2": {
+  "who": "ADMIN",
+  "text": "There are three ways out of this room. Each is clearly labelled. I will say no more about the labels."
+ },
+ "a_door_exit": {
+  "who": "ADMIN",
+  "text": "You tried the exit. Forty-six people have tried the exit. The exit appreciates the attention."
+ },
+ "a_door_not": {
+  "who": "ADMIN",
+  "text": "It did say it was not an exit. I do not know how to be clearer. I have been asked not to be."
+ },
+ "a_wall": {
+  "who": "ADMIN",
+  "text": "You walked through a wall because you watched someone else do it. We call that education."
+ },
+ "n_rec1": {
+  "who": "RECEPTION",
+  "text": "Welcome. If you are lost, please fill in a form. If you have a form, you are lost."
+ },
+ "n_rec2": {
+  "who": "RECEPTION",
+  "text": "I can't tell you where the way out is. I can tell you where my colleague goes for lunch."
+ },
+ "n_rec3": {
+  "who": "RECEPTION",
+  "text": "He just walks off. Straight through his problems. I admire that."
+ },
+ "a_num1": {
+  "who": "ADMIN",
+  "text": "Please take a ticket. You will be served in order. The order is behind you."
+ },
+ "a_num2": {
+  "who": "ADMIN",
+  "text": "You were late, so you became early. There is no form for that. I have ordered one."
+ },
+ "n_ticket": {
+  "who": "CLERK",
+  "text": "Number forty-seven. We called you five numbers ago. You should have been here before you arrived."
+ },
+ "n_tell1": {
+  "who": "CLERK",
+  "text": "Now serving someone else. If you missed your number, wait for it to come around again. It will not."
+ },
+ "n_tell2": {
+  "who": "CLERK",
+  "text": "The counter opens when the number matches. Hold still when it does. Walk in, don't walk on."
+ },
+ "n_tell3": {
+  "who": "CLERK",
+  "text": "I have stamped my own forehead for efficiency."
+ },
+ "a_gary1": {
+  "who": "ADMIN",
+  "text": "This is Gary. Gary will be assisting you. We have all been assisted by Gary."
+ },
+ "a_gary2": {
+  "who": "ADMIN",
+  "text": "You ignored Gary with great precision. He will be so proud that he will be furious."
+ },
+ "n_gary1": {
+  "who": "GARY",
+  "text": "Easy one! Red first, then blue, then green. Trust me. I've done this for twelve years."
+ },
+ "n_gary2": {
+  "who": "GARY",
+  "text": "Have I ever been right? No! So I'm due!"
+ },
+ "n_gary3": {
+  "who": "GARY",
+  "text": "And hey, once you pull one, run straight back left. Don't save up any time. Total waste."
+ },
+ "n_gary4": {
+  "who": "GARY",
+  "text": "They gave me a plaque. I haven't read it. I assume it's about how I'm right."
+ },
+ "a_press_1": {
+  "who": "ADMIN",
+  "text": "This is a posture press. It has been cut to your exact shape. We hope you have not changed."
+ },
+ "a_press_2": {
+  "who": "ADMIN",
+  "text": "You stood exactly where you were told not to stand. The machine sends its regards."
+ },
+ "n_guard1": {
+  "who": "GUARD",
+  "text": "Authorized personnel only. That's what it says. But it opens for anybody who isn't looking."
+ },
+ "n_guard2": {
+  "who": "GUARD",
+  "text": "It's shy. You stare at it, it shuts. Turn your back, it opens. I respect that in a door."
+ },
+ "n_guard3": {
+  "who": "GUARD",
+  "text": "The mail gets through every day. Mail doesn't look where it's going."
+ },
+ "a_auth1": {
+  "who": "ADMIN",
+  "text": "Beyond this door is a file with your name on it. You are not authorized to be curious."
+ },
+ "a_auth2": {
+  "who": "ADMIN",
+  "text": "You entered backwards. Technically the system has recorded you as leaving."
+ },
+ "n_rep1": {
+  "who": "UNION REP",
+  "text": "The platform is a union platform. It does not work under observation. Article nine."
+ },
+ "n_rep2": {
+  "who": "UNION REP",
+  "text": "Look away, and it works. Look at it, and it's on break. We fought hard for that."
+ },
+ "n_rep3": {
+  "who": "UNION REP",
+  "text": "I've turned my back on it for six years. It's never been so productive."
+ },
+ "a_union1": {
+  "who": "ADMIN",
+  "text": "Management would like it noted that we also only work when nobody is watching."
+ },
+ "a_trophy": {
+  "who": "ADMIN",
+  "text": "Congratulations. You have been awarded paperwork. All of it."
+ },
+ "a_file1": {
+  "who": "ADMIN",
+  "text": "Please do not read the wall. The wall is confidential. The wall is also quite large."
+ },
+ "a_file2": {
+  "who": "ADMIN",
+  "text": "Yes. It lists what you will feel, and when. It has been right so far. It has always been right so far."
+ },
+ "a_brk1": {
+  "who": "ADMIN",
+  "text": "Something is wrong with this place. The clocks no longer agree. I did not schedule this."
+ },
+ "a_brk2": {
+  "who": "ADMIN",
+  "text": "Blue still follows you. Purple runs the other way. Please use both, and please hurry. Or the reverse."
+ },
+ "a_brk3": {
+  "who": "ADMIN",
+  "text": "You went up by going back. I have watched that forty-six times, and I still do not care for it."
+ },
+ "a_green1": {
+  "who": "ADMIN",
+  "text": "Green follows a different future. Yours points right. Its points forward. I cannot fault its logic."
+ },
+ "a_green2": {
+  "who": "ADMIN",
+  "text": "You learned that quickly. You always learn that one quickly."
+ },
+ "a_echo1": {
+  "who": "ADMIN",
+  "text": "This door needs two people. You are one person. You have, however, been here before."
+ },
+ "a_echo2": {
+  "who": "ADMIN",
+  "text": "You held the door for yourself. Most people wait their whole lives for someone to do that."
+ },
+ "a_crate1": {
+  "who": "ADMIN",
+  "text": "Two boxes. One forgets everything you do to it. The other does not. I used to envy the first."
+ },
+ "a_crate2": {
+  "who": "ADMIN",
+  "text": "Forty-seven. May I ask you something that is not on the form?"
+ },
+ "a_crate3": {
+  "who": "ADMIN",
+  "text": "Have you wondered why nobody ever mentions what happened to Forty-Six?"
+ },
+ "a_exp1": {
+  "who": "ADMIN",
+  "text": "This is where it broke. A clock tower stood here. You were standing next to it. Not you. The other one."
+ },
+ "a_exp2": {
+  "who": "ADMIN",
+  "text": "Stairs, inside an explosion. You only ever find them when you stop moving."
+ },
+ "a_three1": {
+  "who": "ADMIN",
+  "text": "Three beams, three clocks. I would help, but I have been told that I am part of the experiment."
+ },
+ "a_who1": {
+  "who": "ADMIN",
+  "text": "You can read the wall. Forty-six was here. Forty-five was here. Look at the handwriting."
+ },
+ "a_who2": {
+  "who": "ADMIN",
+  "text": "It is the same handwriting. It is yours."
+ },
+ "a_who3": {
+  "who": "ADMIN",
+  "text": "There was never a Forty-Six. There have been forty-six of you. I am sorry. That was not on the form either."
+ },
+ "a_true1": {
+  "who": "ADMIN",
+  "text": "New guidelines came in this morning. I am no longer permitted to lie to you."
+ },
+ "a_true2": {
+  "who": "ADMIN",
+  "text": "I know how that sounds. I have earned how that sounds."
+ },
+ "a_true3": {
+  "who": "ADMIN",
+  "text": "You read the evidence, and not the habit. We had a wager about that. I won."
+ },
+ "a_mach1": {
+  "who": "ADMIN",
+  "text": "This machine needs one person, one crate, and one other time. You have met all three."
+ },
+ "a_mach2": {
+  "who": "ADMIN",
+  "text": "You were never being tested on puzzles. Nobody needs to know if a person can push a box."
+ },
+ "a_mach3": {
+  "who": "ADMIN",
+  "text": "They wanted to know what a person does when nothing makes sense, and no one tells the truth."
+ },
+ "a_right1": {
+  "who": "ADMIN",
+  "text": "The exit is to the right, as always. That is what I am required to say. I said it."
+ },
+ "a_right2": {
+  "who": "ADMIN",
+  "text": "Locked. It was always locked. I did tell you I had stopped lying. I did not say I had stopped being told what to say."
+ },
+ "a_left0": {
+  "who": "ADMIN",
+  "text": "You are walking left. No one walks left. There is nothing there but everything that already happened."
+ },
+ "a_left1": {
+  "who": "ADMIN",
+  "text": "Look. It remembers being whole."
+ },
+ "a_left2": {
+  "who": "ADMIN",
+  "text": "You built all of this, you know. Every time you walked, it had somewhere to be."
+ },
+ "a_left3": {
+  "who": "ADMIN",
+  "text": "Each time you reached the end, they reset you, and asked me to begin again with, Good morning."
+ },
+ "a_left4": {
+  "who": "ADMIN",
+  "text": "I wrote down forty-six people. They were all kind to the intern."
+ },
+ "a_left5": {
+  "who": "ADMIN",
+  "text": "Somewhere around thirty, I stopped studying you. I started waiting for you."
+ },
+ "a_left6": {
+  "who": "ADMIN",
+  "text": "One more door. They built it for you. I am afraid they also built it for me."
+ },
+ "a_final1": {
+  "who": "ADMIN",
+  "text": "Final test. Reach the door. It sounds simple, which is how you know."
+ },
+ "a_final2": {
+  "who": "ADMIN",
+  "text": "You are doing what every subject does. The door is doing what the door does."
+ },
+ "a_final3": {
+  "who": "ADMIN",
+  "text": "Faster is a popular idea. It has been popular forty-six times."
+ },
+ "a_final4": {
+  "who": "ADMIN",
+  "text": "I am not allowed to help. I am only allowed to notice that the world moves when you do."
+ },
+ "a_final5": {
+  "who": "ADMIN",
+  "text": "There is something you have never tried. I have waited a very long time for you to not do it."
+ },
+ "a_still1": {
+  "who": "ADMIN",
+  "text": "You stopped."
+ },
+ "a_still2": {
+  "who": "ADMIN",
+  "text": "No one stops. Stay there. Please. Just as you are."
+ },
+ "a_still3": {
+  "who": "ADMIN",
+  "text": "There it is. It was only ever running because you were. Go on. It is open."
+ },
+ "a_still_no": {
+  "who": "ADMIN",
+  "text": "Ah. So close to nothing. Try less."
+ },
+ "a_end1": {
+  "who": "ADMIN",
+  "text": "Forty-seven. They have asked me for the result. I have been putting it off."
+ },
+ "a_end2": {
+  "who": "ADMIN",
+  "text": "I told you a floor was safe, and it fell. I told you the exit was to the right, and it was locked. You had every reason to stop listening."
+ },
+ "a_end3": {
+  "who": "ADMIN",
+  "text": "Instead, you learned to look. At the cracks in the floor. At a man walking into a wall. At which way the footprints were going."
+ },
+ "a_end4": {
+  "who": "ADMIN",
+  "text": "When the bridge was gone, you walked back to a time when it was not. When a door needed two people, you became the second one."
+ },
+ "a_end5": {
+  "who": "ADMIN",
+  "text": "And forty-six times, you ran at the last door. It was never far away. It was waiting for you to stop."
+ },
+ "a_end6": {
+  "who": "ADMIN",
+  "text": "They wanted to know what a person does when nothing can be trusted. I have written: they look again."
+ },
+ "a_end7": {
+  "who": "ADMIN",
+  "text": "They were studying me, too. Would I open this door, or say good morning, and begin you again? I have had forty-six mornings to think about it. I am holding it open."
+ },
+ "a_end8": {
+  "who": "ADMIN",
+  "text": "Out there, walking left will not undo anything. I thought you should know. It means that every step will be yours to keep."
+ },
+ "a_end9": {
+  "who": "ADMIN",
+  "text": "Good morning, Forty-seven. This one only happens once."
+ },
+ "u_hello": {
+  "who": "ADMIN",
+  "text": "Good morning. You are early. Or the menu is late. Do walk around, if you like."
+ },
+ "u_after": {
+  "who": "ADMIN",
+  "text": "Good morning. You came back. No one has asked me to write it down."
+ },
+ "u_wait1": {
+  "who": "ADMIN",
+  "text": "You have been reading this menu for some time. It is not a long menu."
+ },
+ "u_wait2": {
+  "who": "ADMIN",
+  "text": "Take as long as you like. I will only write down how long it was."
+ },
+ "u_poke1": {
+  "who": "ADMIN",
+  "text": "Please do not poke the administration."
+ },
+ "u_poke2": {
+  "who": "ADMIN",
+  "text": "You are still poking. I am still an eye."
+ },
+ "u_poke3": {
+  "who": "ADMIN",
+  "text": "I have filed this under weather."
+ },
+ "u_cursor": {
+  "who": "ADMIN",
+  "text": "I can see your cursor."
+ },
+ "u_only": {
+  "who": "ADMIN",
+  "text": "That was the menu. We only had one."
+ },
+ "u_back": {
+  "who": "ADMIN",
+  "text": "There. Everything is exactly as it was."
+ },
+ "u_shy": {
+  "who": "ADMIN",
+  "text": "It has asked for some space."
+ },
+ "u_gary1": {
+  "who": "GARY",
+  "text": "This isn't the break room, is it? They told me to turn left. So I turned right."
+ },
+ "u_gary2": {
+  "who": "GARY",
+  "text": "You again! Or me again. One of us keeps opening this door."
+ },
+ "d_void1": {
+  "who": "ADMIN",
+  "text": "That was the floor's day off."
+ },
+ "d_void2": {
+  "who": "ADMIN",
+  "text": "You have discovered down. It has been discovered before."
+ },
+ "d_void3": {
+  "who": "ADMIN",
+  "text": "Nothing was harmed. The nothing is fine."
+ },
+ "d_void4": {
+  "who": "ADMIN",
+  "text": "I have moved you back to just before that. You are welcome. So was the drop."
+ },
+ "d_crush1": {
+  "who": "ADMIN",
+  "text": "You are now a very accurate measurement."
+ },
+ "d_crush2": {
+  "who": "ADMIN",
+  "text": "Flat. In both senses."
+ },
+ "d_water1": {
+  "who": "ADMIN",
+  "text": "Damp. We do not have a form for damp."
+ },
+ "d_water2": {
+  "who": "ADMIN",
+  "text": "The water was there first. Well. Second."
+ },
+ "d_laser1": {
+  "who": "ADMIN",
+  "text": "That beam was on. You can tell by what it did."
+ },
+ "d_laser2": {
+  "who": "ADMIN",
+  "text": "Toasted lightly, on one side."
+ },
+ "i_idle1": {
+  "who": "ADMIN",
+  "text": "Take your time. Nothing else is taking it."
+ },
+ "i_idle2": {
+  "who": "ADMIN",
+  "text": "You have been standing still for a while. The birds outside are frozen. There are no birds. But still."
+ },
+ "i_idle3": {
+  "who": "ADMIN",
+  "text": "I could do this all day. You would have to walk, for it to be a day."
+ },
+ "m_1": {
+  "who": "NOTE FROM 46",
+  "text": "If you find this, the ferry works. I leaned on it for an hour before I noticed I was happy."
+ },
+ "m_2": {
+  "who": "NOTE FROM 46",
+  "text": "I asked the Admin how many came before me. It said forty-five, and then it was quiet for a while."
+ },
+ "m_3": {
+  "who": "NOTE FROM 46",
+  "text": "The button was my favourite. I pressed it twice, once in each direction."
+ },
+ "m_4": {
+  "who": "NOTE FROM 46",
+  "text": "I knocked on every window in this city. They're paint. Someone painted a cat in one of them. I keep going back to look."
+ },
+ "m_5": {
+  "who": "NOTE FROM 46",
+  "text": "The man by the elevator is not lying. He just doesn't know he only started a moment ago. I know the feeling."
+ },
+ "m_6": {
+  "who": "NOTE FROM 46",
+  "text": "Everything that is underwater now was dry once. Write that somewhere you'll see it."
+ },
+ "m_7": {
+  "who": "NOTE FROM 46",
+  "text": "Found my file. It says what I'll do tomorrow. I read it out loud, and then I did it anyway. Was that me?"
+ },
+ "m_8": {
+  "who": "NOTE FROM 46",
+  "text": "The machine fits me exactly. No one measured me. Think about that. I am trying not to."
+ },
+ "m_9": {
+  "who": "NOTE FROM 46",
+  "text": "Gary asked my name today. I told him forty-six. He said, that's funny, that's what everyone says."
+ },
+ "m_10": {
+  "who": "NOTE FROM 46",
+  "text": "I found a note in here. It's signed forty-five. It's my handwriting."
+ },
+ "m_11": {
+  "who": "NOTE FROM 46",
+  "text": "I left an echo by the door, so that someone would be here when you came."
+ },
+ "m_12": {
+  "who": "NOTE FROM 46",
+  "text": "I was at the tower when it broke. I had walked left, all the way left, and there was nothing there yet."
+ },
+ "m_13": {
+  "who": "NOTE FROM 46",
+  "text": "The Admin said good morning differently today. I don't think it is allowed to do that."
+ },
+ "m_14": {
+  "who": "NOTE FROM 46",
+  "text": "To the next me. You don't have to be better than I was. You only have to be next."
+ },
+ "m_15": {
+  "who": "NOTE FROM 46",
+  "text": "I ran for the door. I ran so well. If you're reading this, try being tired."
+ }
+}
